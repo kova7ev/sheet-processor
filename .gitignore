@@ -1,0 +1,6 @@
+*class
+.metadata/
+RemoteSystemsTempFiles/
+XoredSheetProcessor/.classpath
+XoredSheetProcessor/.gitignore
+README.md

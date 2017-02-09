@@ -1,0 +1,4 @@
+3	4
+12	=C2	=C3+D2	'Sample
+=A1+B1*C1/5	=A2*B1	=B3-C2	'Spread
+'Test	=4-3	5	'Sheet
